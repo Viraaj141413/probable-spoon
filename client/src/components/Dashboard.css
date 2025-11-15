@@ -1,0 +1,135 @@
+.dashboard {
+  background: rgba(20, 20, 30, 0.8);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 0, 0, 0.2);
+}
+
+.dashboard h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  color: #ff6b6b;
+}
+
+.dashboard-empty {
+  padding: 3rem;
+  text-align: center;
+  color: #666;
+}
+
+.sessions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.session-card {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  padding: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.session-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 0, 0, 0.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.session-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.session-status.running {
+  background: rgba(0, 255, 0, 0.1);
+  color: #00ff00;
+}
+
+.session-status.completed {
+  background: rgba(0, 100, 255, 0.1);
+  color: #0099ff;
+}
+
+.session-status.stopped {
+  background: rgba(255, 100, 0, 0.1);
+  color: #ff6600;
+}
+
+.session-action {
+  font-weight: 600;
+  color: #ff6b6b;
+  text-transform: capitalize;
+}
+
+.session-info {
+  margin-bottom: 1rem;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  font-size: 0.85rem;
+}
+
+.info-row .label {
+  color: #888;
+}
+
+.info-row .value {
+  color: #ddd;
+  font-weight: 500;
+}
+
+.session-results {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.result-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.result-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.result-label {
+  font-size: 0.75rem;
+  color: #888;
+  text-transform: uppercase;
+}
+
+.result-item.success .result-value {
+  color: #00ff00;
+}
+
+.result-item.failed .result-value {
+  color: #ff6b6b;
+}
+
+.result-item.running .result-value {
+  color: #00aaff;
+}

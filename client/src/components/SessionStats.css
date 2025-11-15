@@ -1,0 +1,136 @@
+.session-stats {
+  background: rgba(20, 20, 30, 0.8);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 0, 0, 0.2);
+}
+
+.stats-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.stats-header h2 {
+  font-size: 1.5rem;
+  color: #ff6b6b;
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.running {
+  background: rgba(0, 255, 0, 0.1);
+  color: #00ff00;
+}
+
+.status-badge.completed {
+  background: rgba(0, 100, 255, 0.1);
+  color: #0099ff;
+}
+
+.status-badge.stopped {
+  background: rgba(255, 100, 0, 0.1);
+  color: #ff6600;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stat-card {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  padding: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.stat-card.success {
+  border-color: rgba(0, 255, 0, 0.3);
+}
+
+.stat-card.error {
+  border-color: rgba(255, 0, 0, 0.3);
+}
+
+.stat-card.running {
+  border-color: rgba(0, 170, 255, 0.3);
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.success .stat-value {
+  color: #00ff00;
+}
+
+.error .stat-value {
+  color: #ff6b6b;
+}
+
+.running .stat-value {
+  color: #00aaff;
+}
+
+.progress-section {
+  margin-bottom: 1.5rem;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.progress-bar {
+  height: 8px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ff0000, #ff6b6b);
+  transition: width 0.3s ease;
+}
+
+.stop-button {
+  width: 100%;
+  padding: 0.75rem;
+  background: rgba(255, 0, 0, 0.2);
+  border: 1px solid #ff0000;
+  border-radius: 6px;
+  color: #ff6b6b;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.stop-button:hover {
+  background: rgba(255, 0, 0, 0.3);
+  transform: translateY(-2px);
+}
